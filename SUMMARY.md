@@ -47,6 +47,11 @@
     * [v4.0](method/fase-4-reporting/cvss/v4.0.md)
   * [Toma de notas](method/fase-4-reporting/toma-de-notas.md)
 
+## OSCP Cheat Sheet
+
+* [Page](oscp-cheat-sheet/page.md)
+* [1. Lateral Movement in Active Directory](oscp-cheat-sheet/1.-lateral-movement-in-active-directory.md)
+
 ## 👾 Malware
 
 * [Malware DevOps](malware/malware-devops.md)
