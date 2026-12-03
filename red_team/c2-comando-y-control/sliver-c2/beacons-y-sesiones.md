@@ -104,8 +104,8 @@ sliver > jobs
 
 Para la entrega (deliver) y ejecución del malware, se optó por el uso de `python -m http.server` en la carpeta donde se encuentra, el implante y luego en la maquina victima solo se tiene que descargar y ejecutar el implante. Existen muchas formas de deliver o entrega de malware, se puede llegar desde la ejecución de algún exploit, desde ingeniería social, por medio de un usb entre otras. En este post solo se explora la forma de deliver desde descarga web de los binarios, tome en cuenta que los implantes de sliver suelen ser detectados por Microsoft Defender, se puede crear un [<mark style="color:green;">**stager**</mark>](stagers-basics.md) personalizado con alguna técnica de evasión de sistemas de detección, para eso se recomienda leer las entradas de Malware escritas en este blog:
 
-{% content-ref url="broken-reference" %}
-[Broken link](broken-reference)
+{% content-ref url="https://app.gitbook.com/s/ghTUs02Gr2jdaFqpzAHM/malware" %}
+[Malware](https://app.gitbook.com/s/ghTUs02Gr2jdaFqpzAHM/malware)
 {% endcontent-ref %}
 
 {% code overflow="wrap" %}

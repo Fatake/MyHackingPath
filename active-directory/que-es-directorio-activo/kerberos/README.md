@@ -4,6 +4,12 @@
 
 Kerberos es un protocolo de autenticación, no de autorización. En otras palabras, permite identificar a cada usuario, que proporciona una contraseña secreta, pero **no valida a qué recursos o servicios puede acceder dicho usuario**.
 
+El protocolo de autenticación Kerberos utilizado por Microsoft se adoptó de Kerberos versión 5, creado por el MIT. Kerberos se ha utilizado como el mecanismo de autenticación principal de Microsoft desde Windows Server 2003. Mientras que la autenticación NTLM funciona mediante un paradigma de desafío y respuesta, la autenticación Kerberos basada en Windows utiliza un sistema de tickets.
+
+
+
+Una diferencia clave entre estos dos protocolos (según los sistemas subyacentes) es que, con la autenticación NTLM, el cliente inicia el proceso de autenticación con el propio servidor de la aplicación, como se comentó en la sección anterior. Por otro lado, la autenticación del cliente Kerberos implica el uso de un controlador de dominio en el rol de <a href="https://en.wikipedia.org/wiki/Key_distribution_center" target="_blank">_Key Distribution Center_</a> (KDC). El cliente inicia el proceso de autenticación con el KDC y no con el servidor de la aplicación. En cada controlador de dominio se ejecuta un servicio KDC, que es responsable de emitir tickets de sesión y claves de sesión temporales a usuarios y equipos.
+
 ### Elementos de kerberos
 
 #### **Capa de transporte**

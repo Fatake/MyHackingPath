@@ -93,8 +93,7 @@ script.js
 > }​​​​​​​​​​​​​​​​​​​​\
 > setTimeout(disablePinning, 1000)
 
-\
-
+<br>
 
 Se ejecuta de la siguiente forma:
 

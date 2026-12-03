@@ -44,7 +44,7 @@ Name                    : evilcorpt.corp
 
 En la evidencia previa, podemos apreciar la ejecución exitosa de `Get-NetDomain`.
 
-Te recomendamos usar [Broken link](broken-reference "mention")
+Te recomendamos usar [Broken link](/broken/pages/gurbukb6XofMwEC6YzbX "mention")
 
 ### La clave de una buena auditoria esta en la enumeración
 

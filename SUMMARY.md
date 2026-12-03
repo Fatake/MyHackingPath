@@ -191,6 +191,7 @@
   * [Componentes Físicos](active-directory/que-es-directorio-activo/fisicos.md)
   * [Componentes Lógicos](active-directory/que-es-directorio-activo/logicos.md)
   * [GPO VS ACL](active-directory/que-es-directorio-activo/gpo-vs-acl.md)
+  * [NTLM](active-directory/que-es-directorio-activo/ntlm.md)
   * [Kerberos](active-directory/que-es-directorio-activo/kerberos/README.md)
     * [Funcionamiento de Kerberos](active-directory/que-es-directorio-activo/kerberos/funcionamiento-de-kerberos.md)
   * [Usuarios por defecto](active-directory/que-es-directorio-activo/usuarios-por-defecto.md)
