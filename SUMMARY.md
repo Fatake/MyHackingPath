@@ -49,7 +49,10 @@
 
 ## OSCP Cheat Sheet
 
-* [Page](oscp-cheat-sheet/page.md)
+* [OSCP syllabus](oscp-cheat-sheet/oscp-syllabus.md)
+* [Initial Access](oscp-cheat-sheet/initial-access.md)
+* [Client-Side Attacks && Phishing](oscp-cheat-sheet/client-side-attacks-and-and-phishing.md)
+* [Page 1](oscp-cheat-sheet/page-1.md)
 * [1. Lateral Movement in Active Directory](oscp-cheat-sheet/1.-lateral-movement-in-active-directory.md)
 
 ## 👾 Malware
